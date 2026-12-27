@@ -1,6 +1,6 @@
 # AtmosKeeper
 
-AtmosKeeper is a small Windows 11 x64 desktop app that loops a user-selected MP4 at a deliberately low playback volume.
+AtmosKeeper is a small Windows 11 x64 background app that automatically loops `atmos.mp4` from the same directory as the executable at 0.2% software volume. It does not show a window or system tray icon.
 
 ## Build and run
 
@@ -18,7 +18,7 @@ dotnet publish -c Release -r win-x64 --self-contained true
 
 The published files are placed under `bin\Release\net8.0-windows\win-x64\publish`.
 
-Choose an MP4, click **Play loop**, and adjust the playback volume between 0% and 5% (default 1%). The player uses Windows media playback, so supported codecs and Dolby extensions must be installed on the PC.
+Place your `atmos.mp4` next to `AtmosKeeper.exe` and run the app. For the downloaded publish artifact, extract the ZIP and copy `atmos.mp4` into the extracted folder. The process runs in the background; use Task Manager to stop it. If the file is missing or playback fails, the app exits and records the error in `%LOCALAPPDATA%\AtmosKeeper\AtmosKeeper.log`.
 
 ## Audio and Atmos behavior
 
