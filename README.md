@@ -18,7 +18,7 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 The published files are placed under `bin\Release\net8.0-windows\win-x64\publish`.
 
-The downloaded artifact contains only `AtmosKeeper.exe`; the app's .NET and native dependencies are bundled into it. Windows may extract native components to a temporary directory when the app starts. Place your `atmos.mp4` next to `AtmosKeeper.exe` and run the app; the media file remains separate. The process runs in the background; use Task Manager to stop it. If the file is missing or playback fails, the app exits and records the error in `%LOCALAPPDATA%\AtmosKeeper\AtmosKeeper.log`.
+The downloaded artifact contains only `AtmosKeeper.exe`; the app's .NET and native dependencies are bundled into it. Windows may extract native components to a temporary directory when the app starts. Place your `atmos.mp4` next to `AtmosKeeper.exe` and run the app; the media file remains separate. The process runs in the background, automatically restarts playback after Windows resumes from sleep, and can be stopped through Task Manager. If the file is missing or playback fails, the app exits and records the error in `%LOCALAPPDATA%\AtmosKeeper\AtmosKeeper.log`.
 
 ## Audio and Atmos behavior
 
