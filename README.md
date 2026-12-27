@@ -1,6 +1,6 @@
 # AtmosKeeper
 
-AtmosKeeper is a small Windows 11 x64 background app that automatically loops `atmos.mp4` from the same directory as the executable at 0.2% software volume. It does not show a window or system tray icon.
+AtmosKeeper is a small Windows 11 x64 background app that automatically loops (user supplied) `atmos.mp4` from the same directory as the executable at 0.2% software volume. It does not show a window or system tray icon.
 
 ## Build and run
 
